@@ -1,0 +1,7 @@
+.env*
+demo-data.json
+test-results
+evidence
+.next
+node_modules
+.git
