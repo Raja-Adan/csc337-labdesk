@@ -1,0 +1,22 @@
+
+> campus@1.0.0 test
+> jest --runInBand && playwright test
+
+PASS tests/health.test.tsx
+  √ health returns 503 when the API is unreachable (8 ms)
+
+PASS tests/components.test.tsx
+  √ empty equipment selection prevents submission (95 ms)
+  √ equipment card shows current stock and links to details (19 ms)
+
+Test Suites: 2 passed, 2 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        1.782 s
+Ran all test suites.
+
+Running 1 test using 1 worker
+
+  ok 1 e2e\loan.spec.ts:2:1 › student1 creates a loan and sees a conflict rolled back (2.1s)
+
+  1 passed (3.3s)

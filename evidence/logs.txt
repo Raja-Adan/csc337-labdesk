@@ -1,0 +1,3 @@
+{"level":30,"time":1798574625743,"correlationId":"exam-Fa23-bcs-010","path":"/api/health","method":"GET","msg":"Checking API"}
+{"level":30,"time":1798574625794,"correlationId":"exam-Fa23-bcs-010","path":"/api/v1/resources","method":"GET","status":200,"msg":"Campus API response"}
+{"level":30,"time":1798574625821,"correlationId":"exam-Fa23-bcs-010","path":"/api/health","method":"GET","status":200,"msg":"Health check complete"}
